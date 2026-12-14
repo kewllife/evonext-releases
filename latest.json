@@ -1,0 +1,6 @@
+{
+  "version": "26.12.13-test",
+  "versionCode": 20261213,
+  "apkUrl": "http://127.0.0.1:8090/evonext-debug-1214n.apk",
+  "notes": "Updater verification build — staged test entry, replaced at release cut."
+}
