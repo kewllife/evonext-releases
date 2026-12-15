@@ -1,6 +1,6 @@
 {
-  "version": "26.12.13-test",
+  "version": "26.12.13",
   "versionCode": 20261213,
-  "apkUrl": "http://127.0.0.1:8090/evonext-debug-1214n.apk",
-  "notes": "Updater verification build — staged test entry, replaced at release cut."
+  "apkUrl": "https://github.com/kewllife/evonext-releases/releases/download/v26.12.13/evonext.apk",
+  "notes": "EvoNext v26.12.13 \u2014 ships the in-app self-updater (one-tap installs from 26.12.14 onward)."
 }
