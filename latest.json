@@ -2,5 +2,12 @@
   "version": "26.12.16",
   "versionCode": 20261216,
   "apkUrl": "https://apk.evonext.app/26.12.16/evonext.apk",
-  "notes": "EvoNext v26.12.16 \u2014 DM multi-key rotation, disabled-key banner, stale-pair supersede, send-order fix."
+  "notes": "EvoNext v26.12.16 \u2014 DM multi-key rotation, updater download fix, changelog bullets.",
+  "highlights": [
+    "DM multi-key rotation \u2014 threads survive a key rotation",
+    "Permanent banner when a chat key is disabled",
+    "New Chat never starts on a disabled key pair",
+    "Message order fixed \u2014 newest at the bottom",
+    "In-app updater: downloads fixed for VPN/slow networks"
+  ]
 }
