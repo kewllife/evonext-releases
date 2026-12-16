@@ -1,6 +1,6 @@
 {
   "version": "26.12.16",
   "versionCode": 20261216,
-  "apkUrl": "https://github.com/kewllife/evonext-releases/releases/download/v26.12.16/evonext.apk",
+  "apkUrl": "https://apk.evonext.app/26.12.16/evonext.apk",
   "notes": "EvoNext v26.12.16 \u2014 DM multi-key rotation, disabled-key banner, stale-pair supersede, send-order fix."
 }
